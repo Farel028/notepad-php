@@ -1,0 +1,112 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: red;
+  overflow: hidden;
+  background: url("https://doc-08-2c-docs.googleusercontent.com/docs/securesc/68c90smiglihng9534mvqmq1946dmis5/fo0picsp1nhiucmc0l25s29respgpr4j/1631524275000/03522360960922298374/03522360960922298374/1Sx0jhdpEpnNIydS4rnN4kHSJtU1EyWka?e=view&authuser=0&nonce=gcrocepgbb17m&user=03522360960922298374&hash=tfhgbs86ka6divo3llbvp93mg4csvb38")
+    no-repeat center/ cover;
+  border-radius: 10px;
+  box-shadow: 5px 20px 50px #000;
+}
+
+#password-form {
+  margin-bottom: 20px;
+}
+
+#password,
+#save-password {
+  width: 780px;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#submit-btn,
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #573b8a;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #6d44b8;
+}
+
+#notepad {
+  width: 780px;
+  height: 258px;
+  padding: 10px;
+  font-size: 16px;
+  background-color: #e0dede;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+h1 {
+  color: #fff;
+}
+
+#user-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-radius: 8px;
+  color: #fff;
+}
+#logout-btn {
+  padding: 5px 10px;
+  background: red;
+  color: #e0dede;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+@media only screen and (max-width: 768px) {
+  body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+  }
+  .container {
+    width: 320px;
+    height: 535px;
+  }
+  #notepad {
+    width: 298px;
+    height: 300px;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  #user-info {
+    padding: 2px;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Secure Notepad</title>
+    <link rel="stylesheet" href="css/notepad.css" />
+    <script src="https://cdn.jsdelivr.net/npm/docx@5.1.1/dist/docx.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/file-saver@2.0.2/dist/FileSaver.min.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Secure Notepad</h1>
+      <div id="user-info">
+        <p>Hai, <span id="username">...</span>!</p>
+        <button id="logout-btn">Logout</button>
+      </div>
+      <div id="notepad-container">
+        <textarea
+          id="notepad"
+          cols="30"
+          rows="10"
+          placeholder="Start typing your notes here..."
+        ></textarea>
+        <div id="save-password-container" style="display: none">
+          <input
+            type="password"
+            id="save-password"
+            placeholder="Enter save password"
+            required
+          />
+          <button id="confirm-save-btn">Confirm Save</button>
+        </div>
+        <button id="save-btn">Save</button>
+        <button id="clear-btn">Clear</button>
+        <button id="new-btn">New Notepad</button>
+        <button id="load-btn">Load Notepad</button>
+        <button id="download-btn">Download</button>
+      </div>
+    </div>
+    <script src="js/notepad.js"></script>
+  </body>
+</html>
